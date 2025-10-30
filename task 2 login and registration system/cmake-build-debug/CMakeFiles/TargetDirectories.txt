@@ -1,0 +1,3 @@
+C:/Users/laksh/CLionProjects/task 2 login and registration system/cmake-build-debug/CMakeFiles/task_2_login_and_registration_system.dir
+C:/Users/laksh/CLionProjects/task 2 login and registration system/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/laksh/CLionProjects/task 2 login and registration system/cmake-build-debug/CMakeFiles/rebuild_cache.dir
